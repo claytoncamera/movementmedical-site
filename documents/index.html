@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="index,follow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.youtube-nocookie.com; connect-src 'self'; form-action 'self' mailto:; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://movementmedical.us/documents/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Movement Medical">
@@ -38,7 +39,7 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="/"><img src="/assets/logo.png" alt="" width="492" height="132" decoding="async"><span><b>Movement Medical</b><small>Static progressive stretch for the knee</small></span></a>
+    <a class="logo" href="/"><img src="/assets/logo.png" alt="" width="492" height="132"><span><b>Movement Medical</b><small>Static progressive stretch for the knee</small></span></a>
     <nav class="main-nav" aria-label="Main">
       <a class="flex" href="/better-knee-flexion/"><i class="ico flex"></i>Flexion <small>(bending)</small></a>
       <a class="ext" href="/better-knee-extension/"><i class="ico ext"></i>Extension <small>(straightening)</small></a>
@@ -60,26 +61,26 @@
   </div>
   <div class="drawer-cols">
     <div>
-      <h4>Devices</h4>
+      <div class="grp">Devices</div>
       <a href="/better-knee-flexion/"><i class="ico flex"></i>Better Knee<sup class="reg">®</sup> Flexion (bending)</a>
       <a href="/better-knee-extension/"><i class="ico ext"></i>Better Knee<sup class="reg">®</sup> Extension (straightening)</a>
       <a href="/medicare-returns/">Medicare rental returns</a>
     </div>
     <div>
-      <h4>Learn</h4>
+      <div class="grp">Learn</div>
       <a href="/knee-stiffness/">Knee stiffness</a>
       <a href="/patients/">Patients and caregivers</a>
       <a href="/insurance/">Insurance and coverage</a>
       <a href="/veterans/">Veterans</a>
     </div>
     <div>
-      <h4>Professionals</h4>
+      <div class="grp">Professionals</div>
       <a href="/clinicians/">Clinicians: refer a patient</a>
       <a href="/payers/">Payers and case managers</a>
       <a href="/documents/">Documents</a>
     </div>
     <div>
-      <h4>Company</h4>
+      <div class="grp">Company</div>
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
     </div>
@@ -101,15 +102,15 @@
   <div class="wrap">
     <div class="head"><h2>Setup and use.</h2></div>
     <div class="tbl-wrap">
-      <table class="tbl">
+      <table class="tbl list">
         <thead><tr><th>Document</th><th>Device</th><th>Format</th></tr></thead>
         <tbody>
-          <tr><td><a href="/data/Better%20Knee%20Flexion%20Setup%20Instructions%20and%20IFU%20(new%20strap)%20shipped%20assembled%20Reg%20Mark%2011-20-26.pdf">Setup and use instructions (IFU), rev. 2 11/26</a></td><td><span class="dev-label flex"><i class="ico flex"></i>Flexion</span></td><td><span class="status on">PDF</span></td></tr>
-          <tr><td><a href="/better-knee-flexion/#video">Using Better Knee<sup class="reg">®</sup> Flexion</a></td><td><span class="dev-label flex"><i class="ico flex"></i>Flexion</span></td><td><span class="status on">Video</span></td></tr>
-          <tr><td><a href="/data/Better%20Knee%20Extension%20IFU%2010-16-25.pdf">Use instructions (IFU), rev. 5 10/25</a></td><td><span class="dev-label ext"><i class="ico ext"></i>Extension</span></td><td><span class="status on">PDF</span></td></tr>
-          <tr><td><a href="/better-knee-extension/#video">Better Knee<sup class="reg">®</sup> Extension setup and use</a></td><td><span class="dev-label ext"><i class="ico ext"></i>Extension</span></td><td><span class="status on">Video</span></td></tr>
-          <tr><td>How-to quick guide</td><td>Each device</td><td><span class="status soon">Coming soon</span></td></tr>
-          <tr><td>Box setup layout</td><td>Each device</td><td><span class="status soon">Coming soon</span></td></tr>
+          <tr><td data-label="Document"><a href="/data/Better%20Knee%20Flexion%20Setup%20Instructions%20and%20IFU%20(new%20strap)%20shipped%20assembled%20Reg%20Mark%2011-20-26.pdf">Setup and use instructions (IFU), rev. 2 11/26</a></td><td data-label="Device"><span class="dev-label flex"><i class="ico flex"></i>Flexion</span></td><td data-label="Format"><span class="status on">PDF</span></td></tr>
+          <tr><td data-label="Document"><a href="/better-knee-flexion/#video">Using Better Knee<sup class="reg">®</sup> Flexion</a></td><td data-label="Device"><span class="dev-label flex"><i class="ico flex"></i>Flexion</span></td><td data-label="Format"><span class="status on">Video</span></td></tr>
+          <tr><td data-label="Document"><a href="/data/Better%20Knee%20Extension%20IFU%2010-16-25.pdf">Use instructions (IFU), rev. 5 10/25</a></td><td data-label="Device"><span class="dev-label ext"><i class="ico ext"></i>Extension</span></td><td data-label="Format"><span class="status on">PDF</span></td></tr>
+          <tr><td data-label="Document"><a href="/better-knee-extension/#video">Better Knee<sup class="reg">®</sup> Extension setup and use</a></td><td data-label="Device"><span class="dev-label ext"><i class="ico ext"></i>Extension</span></td><td data-label="Format"><span class="status on">Video</span></td></tr>
+          <tr><td data-label="Document">How-to quick guide</td><td data-label="Device">Each device</td><td data-label="Format"><span class="status soon">Coming soon</span></td></tr>
+          <tr><td data-label="Document">Box setup layout</td><td data-label="Device">Each device</td><td data-label="Format"><span class="status soon">Coming soon</span></td></tr>
         </tbody>
       </table>
     </div>
@@ -120,12 +121,12 @@
   <div class="wrap">
     <div class="head"><h2>Medicare rental returns.</h2><p>For Medicare capped rentals only. Devices bought through other plans are yours to keep.</p></div>
     <div class="tbl-wrap">
-      <table class="tbl">
+      <table class="tbl list">
         <thead><tr><th>Document</th><th>Device</th><th>Format</th></tr></thead>
         <tbody>
-          <tr><td><a href="/medicare-returns/">How to return a Medicare rental</a></td><td>Both</td><td><span class="status on">Page</span></td></tr>
-          <tr><td>Return instructions and box layout</td><td><span class="dev-label flex"><i class="ico flex"></i>Flexion</span></td><td><span class="status soon">Coming soon</span></td></tr>
-          <tr><td>Return instructions and box layout</td><td><span class="dev-label ext"><i class="ico ext"></i>Extension</span></td><td><span class="status soon">Coming soon</span></td></tr>
+          <tr><td data-label="Document"><a href="/medicare-returns/">How to return a Medicare rental</a></td><td data-label="Device">Both</td><td data-label="Format"><span class="status on">Page</span></td></tr>
+          <tr><td data-label="Document">Return instructions and box layout</td><td data-label="Device"><span class="dev-label flex"><i class="ico flex"></i>Flexion</span></td><td data-label="Format"><span class="status soon">Coming soon</span></td></tr>
+          <tr><td data-label="Document">Return instructions and box layout</td><td data-label="Device"><span class="dev-label ext"><i class="ico ext"></i>Extension</span></td><td data-label="Format"><span class="status soon">Coming soon</span></td></tr>
         </tbody>
       </table>
     </div>
@@ -136,18 +137,31 @@
   <div class="wrap">
     <div class="head"><h2>For clinicians, payers and the VA.</h2></div>
     <div class="tbl-wrap">
-      <table class="tbl">
+      <table class="tbl list">
         <thead><tr><th>Document</th><th>For</th><th>Format</th></tr></thead>
         <tbody>
-          <tr><td>Product sheet</td><td>Clinicians, payers</td><td><span class="status soon">Coming soon</span></td></tr>
-          <tr><td>Letter of medical necessity template</td><td>Clinicians</td><td><span class="status soon">Coming soon</span></td></tr>
-          <tr><td>Order or referral form</td><td>Clinicians</td><td><span class="status soon">Coming soon</span></td></tr>
-          <tr><td>HCPCS, FDA and accreditation summary</td><td>Payers</td><td><span class="status soon">Coming soon</span></td></tr>
-          <tr><td>One-page VA request sheet</td><td>Veterans, VA clinicians</td><td><span class="status soon">Coming soon</span></td></tr>
+          <tr><td data-label="Document">Product sheet</td><td data-label="For">Clinicians, payers</td><td data-label="Format"><span class="status soon">Coming soon</span></td></tr>
+          <tr><td data-label="Document">Letter of medical necessity template</td><td data-label="For">Clinicians</td><td data-label="Format"><span class="status soon">Coming soon</span></td></tr>
+          <tr><td data-label="Document">Order or referral form</td><td data-label="For">Clinicians</td><td data-label="Format"><span class="status soon">Coming soon</span></td></tr>
+          <tr><td data-label="Document">HCPCS, FDA and accreditation summary</td><td data-label="For">Payers</td><td data-label="Format"><span class="status soon">Coming soon</span></td></tr>
+          <tr><td data-label="Document">One-page VA request sheet</td><td data-label="For">Veterans, VA clinicians</td><td data-label="Format"><span class="status soon">Coming soon</span></td></tr>
         </tbody>
       </table>
     </div>
     <p class="foot">Need something not listed? Call <a href="tel:+18772875633">877-287-5633</a> or email <a href="mailto:info@movementmedical.us">info@movementmedical.us</a>.</p>
+  </div>
+</section>
+
+<section class="talk">
+  <div class="wrap">
+    <div>
+      <h2>Questions? Talk to a person.</h2>
+      <p>Patients, caregivers, clinicians and payers all reach the same team.</p>
+    </div>
+    <div class="actions">
+      <a class="btn white" href="tel:+18772875633">Call 877-287-5633</a>
+      <a class="btn ghost-white" href="/contact/">Send us a message</a>
+    </div>
   </div>
 </section>
 </main>
@@ -161,7 +175,7 @@
         <p><a href="tel:+18772875633">877-287-5633</a><br><a href="mailto:info@movementmedical.us">info@movementmedical.us</a></p>
       </div>
       <div>
-        <h4>Devices</h4>
+        <div class="grp">Devices</div>
         <ul>
           <li><a href="/better-knee-flexion/">Better Knee<sup class="reg">®</sup> Flexion</a></li>
           <li><a href="/better-knee-extension/">Better Knee<sup class="reg">®</sup> Extension</a></li>
@@ -170,7 +184,7 @@
         </ul>
       </div>
       <div>
-        <h4>Who we help</h4>
+        <div class="grp">Who we help</div>
         <ul>
           <li><a href="/knee-stiffness/">Knee stiffness</a></li>
           <li><a href="/patients/">Patients and caregivers</a></li>
@@ -180,7 +194,7 @@
         </ul>
       </div>
       <div>
-        <h4>Company</h4>
+        <div class="grp">Company</div>
         <ul>
           <li><a href="/about/">About</a></li>
           <li><a href="/contact/">Contact</a></li>
@@ -199,11 +213,6 @@
 </footer>
 
 <script src="/site.js"></script>
-<script>
-/* menu: while it is open the page behind it cannot scroll, and focus moves into it */
-(function(){var d=document.querySelector('.drawer'),b=document.querySelector('.burger');if(!d||!b||!window.MutationObserver)return;
-new MutationObserver(function(){var o=d.classList.contains('open');document.documentElement.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);
-if(o){var c=d.querySelector('.close');if(c)c.focus()}else if(d.contains(document.activeElement)){b.focus()}}).observe(d,{attributes:true,attributeFilter:['class']});})();
-</script>
+<script src="/mm.js"></script>
 </body>
 </html>

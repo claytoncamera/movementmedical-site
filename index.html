@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="index,follow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.youtube-nocookie.com; connect-src 'self'; form-action 'self' mailto:; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://movementmedical.us/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Movement Medical">
@@ -39,7 +40,7 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="/"><img src="/assets/logo.png" alt="" width="492" height="132" decoding="async"><span><b>Movement Medical</b><small>Static progressive stretch for the knee</small></span></a>
+    <a class="logo" href="/"><img src="/assets/logo.png" alt="" width="492" height="132"><span><b>Movement Medical</b><small>Static progressive stretch for the knee</small></span></a>
     <nav class="main-nav" aria-label="Main">
       <a class="flex" href="/better-knee-flexion/"><i class="ico flex"></i>Flexion <small>(bending)</small></a>
       <a class="ext" href="/better-knee-extension/"><i class="ico ext"></i>Extension <small>(straightening)</small></a>
@@ -61,26 +62,26 @@
   </div>
   <div class="drawer-cols">
     <div>
-      <h4>Devices</h4>
+      <div class="grp">Devices</div>
       <a href="/better-knee-flexion/"><i class="ico flex"></i>Better Knee<sup class="reg">®</sup> Flexion (bending)</a>
       <a href="/better-knee-extension/"><i class="ico ext"></i>Better Knee<sup class="reg">®</sup> Extension (straightening)</a>
       <a href="/medicare-returns/">Medicare rental returns</a>
     </div>
     <div>
-      <h4>Learn</h4>
+      <div class="grp">Learn</div>
       <a href="/knee-stiffness/">Knee stiffness</a>
       <a href="/patients/">Patients and caregivers</a>
       <a href="/insurance/">Insurance and coverage</a>
       <a href="/veterans/">Veterans</a>
     </div>
     <div>
-      <h4>Professionals</h4>
+      <div class="grp">Professionals</div>
       <a href="/clinicians/">Clinicians: refer a patient</a>
       <a href="/payers/">Payers and case managers</a>
       <a href="/documents/">Documents</a>
     </div>
     <div>
-      <h4>Company</h4>
+      <div class="grp">Company</div>
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
     </div>
@@ -94,6 +95,7 @@
     <h1>A prescribed home stretch for a stiff knee.</h1>
     <p class="lede">After surgery or an injury, a knee can stop bending or straightening as far as it should. Better Knee<sup class="reg">®</sup> uses static progressive stretch (SPS) to hold the knee at the edge of its motion, several times a day, between therapy visits. <strong>Which motion has your knee lost?</strong></p>
 
+    <h2 class="sr">The two Better Knee<sup class="reg">®</sup> devices</h2>
     <div class="dev-tiles">
       <a class="dev-tile flex" href="/better-knee-flexion/">
         <div class="ph"><img src="/assets/flexion-hero.jpg" alt="A man seated in a chair at home with his foot on the Better Knee Flexion footrest, holding the controller" style="object-position:50% 62%" width="1268" height="1300" fetchpriority="high"></div>
@@ -106,7 +108,7 @@
         </div>
       </a>
       <a class="dev-tile ext" href="/better-knee-extension/">
-        <div class="ph"><img src="/assets/extension-hero.jpg" alt="A woman seated with her heel on the Better Knee Extension foam support across two chairs, an air cuff above her knee" style="object-position:60% 55%" width="1600" height="900" decoding="async"></div>
+        <div class="ph"><img src="/assets/extension-hero.jpg" alt="A woman seated with her heel on the Better Knee Extension foam support across two chairs, an air cuff above her knee" style="object-position:60% 55%" width="1600" height="900"></div>
         <div class="bd">
           <span class="dev-label"><i class="ico ext"></i>Loss of extension (straightening)</span>
           <p class="need">"My knee won't straighten all the way."</p>
@@ -163,16 +165,16 @@
       <p>Both use static progressive stretch. They stretch the knee in opposite directions and are used differently at home.</p>
     </div>
     <div class="tbl-wrap">
-      <table class="tbl">
+      <table class="tbl cmp">
         <thead><tr><th></th><th class="flex"><i class="ico flex"></i> Better Knee<sup class="reg">®</sup> Flexion</th><th class="ext"><i class="ico ext"></i> Better Knee<sup class="reg">®</sup> Extension</th></tr></thead>
         <tbody>
-          <tr><th>Use it if your knee…</th><td>won't bend far enough</td><td>won't straighten all the way</td></tr>
-          <tr><th>What moves</th><td>The footrest draws your foot back toward your body</td><td>An air cuff above the knee eases your leg toward straight while your heel rests in foam</td></tr>
-          <tr><th>Where you use it</th><td>Seated in a chair without wheels, near a wall outlet</td><td>Across two chairs of equal height about 3 feet apart, or on a flat surface such as a bed</td></tr>
-          <tr><th>How you control it</th><td>A controller. Release it to stop and hold; use it again to return your leg to the extended position</td><td>A hand bulb. Squeeze to inflate; open the release valve to let the air out</td></tr>
-          <tr><th>Power</th><td>Plugs into a wall outlet (power supply included)</td><td>Inflated by hand with the bulb</td></tr>
-          <tr><th>A typical day*</th><td>Stretches of 10 to 15 minutes, 4 to 6 times a day, about 60 minutes in total</td><td>Stretches of no more than 10 minutes, 4 to 6 times a day, about 60 minutes in total, with rest between</td></tr>
-          <tr><th></th><td><a class="more" href="/better-knee-flexion/">See Flexion</a></td><td><a class="more" href="/better-knee-extension/">See Extension</a></td></tr>
+          <tr><th>Use it if your knee…</th><td data-label="Better Knee® Flexion" data-col="flex">won't bend far enough</td><td data-label="Better Knee® Extension" data-col="ext">won't straighten all the way</td></tr>
+          <tr><th>What moves</th><td data-label="Better Knee® Flexion" data-col="flex">The footrest draws your foot back toward your body</td><td data-label="Better Knee® Extension" data-col="ext">An air cuff above the knee eases your leg toward straight while your heel rests in foam</td></tr>
+          <tr><th>Where you use it</th><td data-label="Better Knee® Flexion" data-col="flex">Seated in a chair without wheels, near a wall outlet</td><td data-label="Better Knee® Extension" data-col="ext">Across two chairs of equal height about 3 feet apart, or on a flat surface such as a bed</td></tr>
+          <tr><th>How you control it</th><td data-label="Better Knee® Flexion" data-col="flex">A controller. Release it to stop and hold; use it again to return your leg to the extended position</td><td data-label="Better Knee® Extension" data-col="ext">A hand bulb. Squeeze to inflate; open the release valve to let the air out</td></tr>
+          <tr><th>Power</th><td data-label="Better Knee® Flexion" data-col="flex">Plugs into a wall outlet (power supply included)</td><td data-label="Better Knee® Extension" data-col="ext">Inflated by hand with the bulb</td></tr>
+          <tr><th>A typical day*</th><td data-label="Better Knee® Flexion" data-col="flex">Stretches of 10 to 15 minutes, 4 to 6 times a day, about 60 minutes in total</td><td data-label="Better Knee® Extension" data-col="ext">Stretches of no more than 10 minutes, 4 to 6 times a day, about 60 minutes in total, with rest between</td></tr>
+          <tr><th></th><td data-label="Better Knee® Flexion" data-col="flex"><a class="more" href="/better-knee-flexion/">See Flexion</a></td><td data-label="Better Knee® Extension" data-col="ext"><a class="more" href="/better-knee-extension/">See Extension</a></td></tr>
         </tbody>
       </table>
     </div>
@@ -221,8 +223,8 @@
         <p style="margin-top:16px">Need a hand? Call <a href="tel:+18772875633">877-287-5633</a>.</p>
       </div>
       <div class="pics">
-        <img src="/assets/flexion-use-2.jpg" alt="A foot on the Flexion footrest, knee partly bent" width="665" height="472" decoding="async">
-        <img src="/assets/extension-use-1.jpg" alt="A woman placing the Extension frame across two chairs" width="693" height="482" decoding="async">
+        <img src="/assets/flexion-use-2.jpg" alt="A foot on the Flexion footrest, knee partly bent" width="665" height="472">
+        <img src="/assets/extension-use-1.jpg" alt="A woman placing the Extension frame across two chairs" width="693" height="482">
       </div>
     </div>
   </div>
@@ -251,7 +253,7 @@
         <p><a href="tel:+18772875633">877-287-5633</a><br><a href="mailto:info@movementmedical.us">info@movementmedical.us</a></p>
       </div>
       <div>
-        <h4>Devices</h4>
+        <div class="grp">Devices</div>
         <ul>
           <li><a href="/better-knee-flexion/">Better Knee<sup class="reg">®</sup> Flexion</a></li>
           <li><a href="/better-knee-extension/">Better Knee<sup class="reg">®</sup> Extension</a></li>
@@ -260,7 +262,7 @@
         </ul>
       </div>
       <div>
-        <h4>Who we help</h4>
+        <div class="grp">Who we help</div>
         <ul>
           <li><a href="/knee-stiffness/">Knee stiffness</a></li>
           <li><a href="/patients/">Patients and caregivers</a></li>
@@ -270,7 +272,7 @@
         </ul>
       </div>
       <div>
-        <h4>Company</h4>
+        <div class="grp">Company</div>
         <ul>
           <li><a href="/about/">About</a></li>
           <li><a href="/contact/">Contact</a></li>
@@ -289,11 +291,6 @@
 </footer>
 
 <script src="/site.js"></script>
-<script>
-/* menu: while it is open the page behind it cannot scroll, and focus moves into it */
-(function(){var d=document.querySelector('.drawer'),b=document.querySelector('.burger');if(!d||!b||!window.MutationObserver)return;
-new MutationObserver(function(){var o=d.classList.contains('open');document.documentElement.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);
-if(o){var c=d.querySelector('.close');if(c)c.focus()}else if(d.contains(document.activeElement)){b.focus()}}).observe(d,{attributes:true,attributeFilter:['class']});})();
-</script>
+<script src="/mm.js"></script>
 </body>
 </html>

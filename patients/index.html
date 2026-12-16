@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="index,follow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.youtube-nocookie.com; connect-src 'self'; form-action 'self' mailto:; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://movementmedical.us/patients/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Movement Medical">
@@ -39,7 +40,7 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="/"><img src="/assets/logo.png" alt="" width="492" height="132" decoding="async"><span><b>Movement Medical</b><small>Static progressive stretch for the knee</small></span></a>
+    <a class="logo" href="/"><img src="/assets/logo.png" alt="" width="492" height="132"><span><b>Movement Medical</b><small>Static progressive stretch for the knee</small></span></a>
     <nav class="main-nav" aria-label="Main">
       <a class="flex" href="/better-knee-flexion/"><i class="ico flex"></i>Flexion <small>(bending)</small></a>
       <a class="ext" href="/better-knee-extension/"><i class="ico ext"></i>Extension <small>(straightening)</small></a>
@@ -61,26 +62,26 @@
   </div>
   <div class="drawer-cols">
     <div>
-      <h4>Devices</h4>
+      <div class="grp">Devices</div>
       <a href="/better-knee-flexion/"><i class="ico flex"></i>Better Knee<sup class="reg">®</sup> Flexion (bending)</a>
       <a href="/better-knee-extension/"><i class="ico ext"></i>Better Knee<sup class="reg">®</sup> Extension (straightening)</a>
       <a href="/medicare-returns/">Medicare rental returns</a>
     </div>
     <div>
-      <h4>Learn</h4>
+      <div class="grp">Learn</div>
       <a href="/knee-stiffness/">Knee stiffness</a>
       <a href="/patients/">Patients and caregivers</a>
       <a href="/insurance/">Insurance and coverage</a>
       <a href="/veterans/">Veterans</a>
     </div>
     <div>
-      <h4>Professionals</h4>
+      <div class="grp">Professionals</div>
       <a href="/clinicians/">Clinicians: refer a patient</a>
       <a href="/payers/">Payers and case managers</a>
       <a href="/documents/">Documents</a>
     </div>
     <div>
-      <h4>Company</h4>
+      <div class="grp">Company</div>
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
     </div>
@@ -139,16 +140,16 @@
       <p>About 60 minutes of stretch, split into six short sessions. This is an example only. <b>Your doctor or therapist sets your schedule.</b></p>
     </div>
     <div class="tbl-wrap">
-      <table class="tbl">
+      <table class="tbl cmp">
         <thead><tr><th>When</th><th class="flex"><i class="ico flex"></i> Flexion</th><th class="ext"><i class="ico ext"></i> Extension</th></tr></thead>
         <tbody>
-          <tr><th>Early morning</th><td>Stretch 10 min</td><td>Stretch 10 min, then rest</td></tr>
-          <tr><th>Mid-morning</th><td>Stretch 10 min</td><td>Stretch 10 min, then rest</td></tr>
-          <tr><th>Midday</th><td>Stretch 10 min</td><td>Stretch 10 min, then rest</td></tr>
-          <tr><th>Afternoon</th><td>Stretch 10 min</td><td>Stretch 10 min, then rest</td></tr>
-          <tr><th>Early evening</th><td>Stretch 10 min</td><td>Stretch 10 min, then rest</td></tr>
-          <tr><th>Evening</th><td>Stretch 10 min</td><td>Stretch 10 min, then rest</td></tr>
-          <tr><th>Total</th><td class="muted">6 stretches, about 60 minutes (the instructions allow 10–15 min, 4 to 6 times)</td><td class="muted">6 stretches, about 60 minutes (no more than 10 min each, 4 to 6 times)</td></tr>
+          <tr><th>Early morning</th><td data-label="Flexion" data-col="flex">Stretch 10 min</td><td data-label="Extension" data-col="ext">Stretch 10 min, then rest</td></tr>
+          <tr><th>Mid-morning</th><td data-label="Flexion" data-col="flex">Stretch 10 min</td><td data-label="Extension" data-col="ext">Stretch 10 min, then rest</td></tr>
+          <tr><th>Midday</th><td data-label="Flexion" data-col="flex">Stretch 10 min</td><td data-label="Extension" data-col="ext">Stretch 10 min, then rest</td></tr>
+          <tr><th>Afternoon</th><td data-label="Flexion" data-col="flex">Stretch 10 min</td><td data-label="Extension" data-col="ext">Stretch 10 min, then rest</td></tr>
+          <tr><th>Early evening</th><td data-label="Flexion" data-col="flex">Stretch 10 min</td><td data-label="Extension" data-col="ext">Stretch 10 min, then rest</td></tr>
+          <tr><th>Evening</th><td data-label="Flexion" data-col="flex">Stretch 10 min</td><td data-label="Extension" data-col="ext">Stretch 10 min, then rest</td></tr>
+          <tr><th>Total</th><td data-label="Flexion" data-col="flex" class="muted">6 stretches, about 60 minutes (the instructions allow 10–15 min, 4 to 6 times)</td><td data-label="Extension" data-col="ext" class="muted">6 stretches, about 60 minutes (no more than 10 min each, 4 to 6 times)</td></tr>
         </tbody>
       </table>
     </div>
@@ -192,7 +193,7 @@
           <li>What should I do if a stretch hurts?</li>
           <li>How does this fit with my physical therapy visits?</li>
         </ol>
-        <div class="actions no-print"><button class="btn line" type="button" onclick="window.print()">Print these questions</button></div>
+        <div class="actions no-print"><button class="btn line" type="button" data-print>Print these questions</button></div>
       </div>
       <div>
         <h2 style="margin-bottom:20px">Common questions.</h2>
@@ -226,7 +227,7 @@
         <p><a href="tel:+18772875633">877-287-5633</a><br><a href="mailto:info@movementmedical.us">info@movementmedical.us</a></p>
       </div>
       <div>
-        <h4>Devices</h4>
+        <div class="grp">Devices</div>
         <ul>
           <li><a href="/better-knee-flexion/">Better Knee<sup class="reg">®</sup> Flexion</a></li>
           <li><a href="/better-knee-extension/">Better Knee<sup class="reg">®</sup> Extension</a></li>
@@ -235,7 +236,7 @@
         </ul>
       </div>
       <div>
-        <h4>Who we help</h4>
+        <div class="grp">Who we help</div>
         <ul>
           <li><a href="/knee-stiffness/">Knee stiffness</a></li>
           <li><a href="/patients/">Patients and caregivers</a></li>
@@ -245,7 +246,7 @@
         </ul>
       </div>
       <div>
-        <h4>Company</h4>
+        <div class="grp">Company</div>
         <ul>
           <li><a href="/about/">About</a></li>
           <li><a href="/contact/">Contact</a></li>
@@ -264,11 +265,6 @@
 </footer>
 
 <script src="/site.js"></script>
-<script>
-/* menu: while it is open the page behind it cannot scroll, and focus moves into it */
-(function(){var d=document.querySelector('.drawer'),b=document.querySelector('.burger');if(!d||!b||!window.MutationObserver)return;
-new MutationObserver(function(){var o=d.classList.contains('open');document.documentElement.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);
-if(o){var c=d.querySelector('.close');if(c)c.focus()}else if(d.contains(document.activeElement)){b.focus()}}).observe(d,{attributes:true,attributeFilter:['class']});})();
-</script>
+<script src="/mm.js"></script>
 </body>
 </html>

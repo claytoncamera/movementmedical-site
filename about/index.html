@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="index,follow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.youtube-nocookie.com; connect-src 'self'; form-action 'self' mailto:; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://movementmedical.us/about/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Movement Medical">
@@ -38,7 +39,7 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="/"><img src="/assets/logo.png" alt="" width="492" height="132" decoding="async"><span><b>Movement Medical</b><small>Static progressive stretch for the knee</small></span></a>
+    <a class="logo" href="/"><img src="/assets/logo.png" alt="" width="492" height="132"><span><b>Movement Medical</b><small>Static progressive stretch for the knee</small></span></a>
     <nav class="main-nav" aria-label="Main">
       <a class="flex" href="/better-knee-flexion/"><i class="ico flex"></i>Flexion <small>(bending)</small></a>
       <a class="ext" href="/better-knee-extension/"><i class="ico ext"></i>Extension <small>(straightening)</small></a>
@@ -60,26 +61,26 @@
   </div>
   <div class="drawer-cols">
     <div>
-      <h4>Devices</h4>
+      <div class="grp">Devices</div>
       <a href="/better-knee-flexion/"><i class="ico flex"></i>Better Knee<sup class="reg">®</sup> Flexion (bending)</a>
       <a href="/better-knee-extension/"><i class="ico ext"></i>Better Knee<sup class="reg">®</sup> Extension (straightening)</a>
       <a href="/medicare-returns/">Medicare rental returns</a>
     </div>
     <div>
-      <h4>Learn</h4>
+      <div class="grp">Learn</div>
       <a href="/knee-stiffness/">Knee stiffness</a>
       <a href="/patients/">Patients and caregivers</a>
       <a href="/insurance/">Insurance and coverage</a>
       <a href="/veterans/">Veterans</a>
     </div>
     <div>
-      <h4>Professionals</h4>
+      <div class="grp">Professionals</div>
       <a href="/clinicians/">Clinicians: refer a patient</a>
       <a href="/payers/">Payers and case managers</a>
       <a href="/documents/">Documents</a>
     </div>
     <div>
-      <h4>Company</h4>
+      <div class="grp">Company</div>
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
     </div>
@@ -95,17 +96,31 @@
         <h1>About Movement Medical.</h1>
         <p class="lede">Movement Medical<sup class="reg">®</sup> LLC makes Better Knee<sup class="reg">®</sup> Flexion and Better Knee<sup class="reg">®</sup> Extension: home devices, available by prescription, that use static progressive stretch for a knee that won't bend or won't straighten all the way.</p>
       </div>
-      <figure class="media"><img src="/assets/flexion-video.jpg" alt="A man lifting a Movement Medical box with the Better Knee Flexion device" width="1280" height="723" fetchpriority="high"></figure>
+      <figure class="media"><img src="/assets/extension-hero.jpg" alt="A woman seated at home with her leg across two chairs, using Better Knee Extension" width="1600" height="900" fetchpriority="high"></figure>
     </div>
   </div>
 </section>
 
 <section class="section" id="what">
   <div class="wrap">
+    <h2 class="sr">What we do and how to reach us</h2>
     <div class="cards">
       <div class="card"><p class="kicker">What we make</p><h3>Two devices, one method</h3><p>Better Knee<sup class="reg">®</sup> Flexion and Better Knee<sup class="reg">®</sup> Extension, each with its own instructions, photo steps and video.</p><a class="more" href="/#compare">Compare the devices</a></div>
       <div class="card"><p class="kicker">Who we work with</p><h3>Patients, clinicians, payers</h3><p>Clinicians prescribe, we work with the patient's plan, and the device ships to the patient's home.</p><a class="more" href="/patients/">How it works</a></div>
       <div class="card"><p class="kicker">How to reach us</p><h3>A person, by phone</h3><p><a href="tel:+18772875633">877-287-5633</a><br><a href="mailto:info@movementmedical.us">info@movementmedical.us</a></p><a class="more" href="/contact/">Contact</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="talk">
+  <div class="wrap">
+    <div>
+      <h2>Questions? Talk to a person.</h2>
+      <p>Patients, caregivers, clinicians and payers all reach the same team.</p>
+    </div>
+    <div class="actions">
+      <a class="btn white" href="tel:+18772875633">Call 877-287-5633</a>
+      <a class="btn ghost-white" href="/contact/">Send us a message</a>
     </div>
   </div>
 </section>
@@ -120,7 +135,7 @@
         <p><a href="tel:+18772875633">877-287-5633</a><br><a href="mailto:info@movementmedical.us">info@movementmedical.us</a></p>
       </div>
       <div>
-        <h4>Devices</h4>
+        <div class="grp">Devices</div>
         <ul>
           <li><a href="/better-knee-flexion/">Better Knee<sup class="reg">®</sup> Flexion</a></li>
           <li><a href="/better-knee-extension/">Better Knee<sup class="reg">®</sup> Extension</a></li>
@@ -129,7 +144,7 @@
         </ul>
       </div>
       <div>
-        <h4>Who we help</h4>
+        <div class="grp">Who we help</div>
         <ul>
           <li><a href="/knee-stiffness/">Knee stiffness</a></li>
           <li><a href="/patients/">Patients and caregivers</a></li>
@@ -139,7 +154,7 @@
         </ul>
       </div>
       <div>
-        <h4>Company</h4>
+        <div class="grp">Company</div>
         <ul>
           <li><a href="/about/">About</a></li>
           <li><a href="/contact/">Contact</a></li>
@@ -158,11 +173,6 @@
 </footer>
 
 <script src="/site.js"></script>
-<script>
-/* menu: while it is open the page behind it cannot scroll, and focus moves into it */
-(function(){var d=document.querySelector('.drawer'),b=document.querySelector('.burger');if(!d||!b||!window.MutationObserver)return;
-new MutationObserver(function(){var o=d.classList.contains('open');document.documentElement.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);
-if(o){var c=d.querySelector('.close');if(c)c.focus()}else if(d.contains(document.activeElement)){b.focus()}}).observe(d,{attributes:true,attributeFilter:['class']});})();
-</script>
+<script src="/mm.js"></script>
 </body>
 </html>

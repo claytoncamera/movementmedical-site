@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="index,follow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.youtube-nocookie.com; connect-src 'self'; form-action 'self' mailto:; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://movementmedical.us/contact/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Movement Medical">
@@ -38,7 +39,7 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="/"><img src="/assets/logo.png" alt="" width="492" height="132" decoding="async"><span><b>Movement Medical</b><small>Static progressive stretch for the knee</small></span></a>
+    <a class="logo" href="/"><img src="/assets/logo.png" alt="" width="492" height="132"><span><b>Movement Medical</b><small>Static progressive stretch for the knee</small></span></a>
     <nav class="main-nav" aria-label="Main">
       <a class="flex" href="/better-knee-flexion/"><i class="ico flex"></i>Flexion <small>(bending)</small></a>
       <a class="ext" href="/better-knee-extension/"><i class="ico ext"></i>Extension <small>(straightening)</small></a>
@@ -60,26 +61,26 @@
   </div>
   <div class="drawer-cols">
     <div>
-      <h4>Devices</h4>
+      <div class="grp">Devices</div>
       <a href="/better-knee-flexion/"><i class="ico flex"></i>Better Knee<sup class="reg">®</sup> Flexion (bending)</a>
       <a href="/better-knee-extension/"><i class="ico ext"></i>Better Knee<sup class="reg">®</sup> Extension (straightening)</a>
       <a href="/medicare-returns/">Medicare rental returns</a>
     </div>
     <div>
-      <h4>Learn</h4>
+      <div class="grp">Learn</div>
       <a href="/knee-stiffness/">Knee stiffness</a>
       <a href="/patients/">Patients and caregivers</a>
       <a href="/insurance/">Insurance and coverage</a>
       <a href="/veterans/">Veterans</a>
     </div>
     <div>
-      <h4>Professionals</h4>
+      <div class="grp">Professionals</div>
       <a href="/clinicians/">Clinicians: refer a patient</a>
       <a href="/payers/">Payers and case managers</a>
       <a href="/documents/">Documents</a>
     </div>
     <div>
-      <h4>Company</h4>
+      <div class="grp">Company</div>
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
     </div>
@@ -97,6 +98,7 @@
 
 <section class="section" id="ways">
   <div class="wrap">
+    <h2 class="sr">Ways to reach us</h2>
     <div class="cards">
       <div class="card"><p class="kicker">Call</p><h3><a href="tel:+18772875633" style="text-decoration:none">877-287-5633</a></h3><a class="btn" href="tel:+18772875633">Call now</a></div>
       <div class="card"><p class="kicker">Email</p><h3><a href="mailto:info@movementmedical.us" style="text-decoration:none">info@movementmedical.us</a></h3><p>Please don't email medical or insurance details.</p><a class="btn line" href="mailto:info@movementmedical.us">Email us</a></div>
@@ -150,7 +152,7 @@
         <p><a href="tel:+18772875633">877-287-5633</a><br><a href="mailto:info@movementmedical.us">info@movementmedical.us</a></p>
       </div>
       <div>
-        <h4>Devices</h4>
+        <div class="grp">Devices</div>
         <ul>
           <li><a href="/better-knee-flexion/">Better Knee<sup class="reg">®</sup> Flexion</a></li>
           <li><a href="/better-knee-extension/">Better Knee<sup class="reg">®</sup> Extension</a></li>
@@ -159,7 +161,7 @@
         </ul>
       </div>
       <div>
-        <h4>Who we help</h4>
+        <div class="grp">Who we help</div>
         <ul>
           <li><a href="/knee-stiffness/">Knee stiffness</a></li>
           <li><a href="/patients/">Patients and caregivers</a></li>
@@ -169,7 +171,7 @@
         </ul>
       </div>
       <div>
-        <h4>Company</h4>
+        <div class="grp">Company</div>
         <ul>
           <li><a href="/about/">About</a></li>
           <li><a href="/contact/">Contact</a></li>
@@ -188,11 +190,6 @@
 </footer>
 
 <script src="/site.js"></script>
-<script>
-/* menu: while it is open the page behind it cannot scroll, and focus moves into it */
-(function(){var d=document.querySelector('.drawer'),b=document.querySelector('.burger');if(!d||!b||!window.MutationObserver)return;
-new MutationObserver(function(){var o=d.classList.contains('open');document.documentElement.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);
-if(o){var c=d.querySelector('.close');if(c)c.focus()}else if(d.contains(document.activeElement)){b.focus()}}).observe(d,{attributes:true,attributeFilter:['class']});})();
-</script>
+<script src="/mm.js"></script>
 </body>
 </html>
